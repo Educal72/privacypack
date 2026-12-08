@@ -44,7 +44,8 @@
                 { "id": "filen", "name": "Filen" },
                 { "id": "photoprism", "name": "PhotoPrism" },
                 { "id": "fossify_gallery", "name": "Fossify Gallery" },
-                { "id": "murena_workspace", "name": "Murena Gallery" }
+                { "id": "murena_workspace", "name": "Murena Gallery" },
+                { "id": "refra", "name": "ReFra" }
             ]
         },
         {
@@ -94,7 +95,8 @@
                 { "id": "waterfox", "name": "Waterfox" },
                 { "id": "ironfox", "name": "IronFox" },
                 { "id": "duckduckgo", "name": "DuckDuckGo Browser" },
-                { "id": "helium", "name": "Helium" }
+                { "id": "helium", "name": "Helium" },
+                { "id": "bare_browser", "name": "Bare Browser" }
             ]
         },
         {
@@ -120,7 +122,8 @@
                 { "id": "imessage", "name": "iMessage" },
                 { "id": "molly", "name": "Molly" },
                 { "id": "fossify_messages", "name": "Fossify Messages" },
-                { "id": "rocket_chat", "name": "Rocket.Chat" }
+                { "id": "rocket_chat", "name": "Rocket.Chat" },
+                { "id": "grapheneos_messages", "name": "GrapheneOS Messages" }
             ]
         },
         {
@@ -256,7 +259,8 @@
             "private_alternatives": [
                 { "id": "fossify_contacts", "name": "Fossify Contacts" },
                 { "id": "proton_mail", "name": "Proton Contacts" },
-                { "id": "tuta_mail", "name": "Tuta Contacts" }
+                { "id": "tuta_mail", "name": "Tuta Contacts" },
+                { "id": "grapheneos_contacts", "name": "GrapheneOS Contacts" }
             ]
         },
         {
@@ -298,7 +302,8 @@
                 { "id": "duckduckgo", "name": "DuckDuckGo VPN" },
                 { "id": "nymvpn", "name": "NymVPN" },
                 { "id": "tor_vpn", "name": "Tor VPN" },
-                { "id": "pia_vpn", "name": "PIA VPN" }
+                { "id": "pia_vpn", "name": "PIA VPN" },
+                { "id": "tailscale", "name": "Tailscale" }
             ]
         },
         {
@@ -361,7 +366,8 @@
                 { "id": "organic_maps", "name": "Organic Maps" },
                 { "id": "kagi", "name": "Kagi Maps" },
                 { "id": "magic_earth", "name": "Magic Earth" },
-                { "id": "osmand", "name": "OsmAnd" }
+                { "id": "osmand", "name": "OsmAnd" },
+                { "id": "ungoogled_maps", "name": "Ungoogled Maps" }
             ]
         },
         {
@@ -379,7 +385,8 @@
                 { "id": "apertium", "name": "Apertium" },
                 { "id": "mozilla_translate", "name": "Mozilla Translate" },
                 { "id": "kagi_translate", "name": "Kagi Translate" },
-                { "id": "brave_translate", "name": "Brave Translate" }
+                { "id": "brave_translate", "name": "Brave Translate" },
+                { "id": "offline_translator", "name": "Offline Translator" }
             ]
         },
         {
@@ -553,7 +560,8 @@
                 { "id": "newpipe", "name": "NewPipe" },
                 { "id": "grayjay", "name": "Grayjay" },
                 { "id": "stremio", "name": "Stremio" },
-                { "id": "libretube", "name": "LibreTube" }
+                { "id": "libretube", "name": "LibreTube" },
+                { "id": "nuvio", "name": "Nuvio" }
             ]
         },
         {
