@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 
 body {
-    background: #161616;
+    background: #1b1b1f;
 }
 
 /* Below the sm breakpoint the export bar sticks to the bottom of the
@@ -34,8 +34,7 @@ body {
 }
 
 .green-text {
-    background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMwvsIAAAJFAQj8cHnTAAAAAElFTkSuQmCC")
-        repeat;
+    background: linear-gradient(120deg, #5ea3ab 30%, #9ccdd1);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;

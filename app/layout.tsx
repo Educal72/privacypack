@@ -26,14 +26,14 @@ export const metadata: Metadata = {
     description:
         "Pick the mainstream apps you used before, show the privacy-respecting tools you have switched to, and share your privacy wins!",
     openGraph: {
-        title: "PrivacyPack",
+        title: "PrivacyPack fork by and for Libra Server and its users",
         description:
             "Pick the mainstream apps you used before, show the privacy-respecting tools you have switched to, and share your privacy wins!",
-        url: "https://privacypack.org",
+        url: "https://libraserver.site/packcreator",
         siteName: "PrivacyPack",
         images: [
             {
-                url: `https://privacypack.org${getAssetUrl("/og-image.png")}`,
+                url: `https://libraserver.site${getAssetUrl("/og-image.png")}`,
                 width: 1200,
                 height: 630,
                 alt: "PrivacyPack Preview",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         title: "PrivacyPack",
         description:
             "Pick the mainstream apps you used before, show the privacy-respecting tools you have switched to, and share your privacy wins!",
-        images: [`https://privacypack.org${getAssetUrl("/og-image.png")}`],
+        images: [`https://libraserver.site${getAssetUrl("/og-image.png")}`],
     },
 };
 
@@ -65,6 +65,22 @@ export default function RootLayout({
                     unavailable nothing there may name it, or WebKit starts
                     loading it for <body> and the render waits for that. */}
                 <div className={`${jetBrainsMono.className} contents`}>
+                    <header
+                        style={{ fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif" }}
+                        className="sticky top-0 z-50 flex h-14 items-center justify-between border-b border-white/10 bg-[#1b1b1f]/90 px-6 backdrop-blur"
+                    >
+                        <a href="/" className="flex items-center gap-2 font-semibold text-white">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img src="/images/1024-1130-modified.png" width={24} height={24} alt="" />
+                            Libra
+                        </a>
+                        <a
+                            href="/"
+                            className="rounded-full bg-[#5ea3ab] px-4 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-[#b95d61]"
+                        >
+                            Back to Libra
+                        </a>
+                    </header>
                     {children}
                 </div>
             </body>

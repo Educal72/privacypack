@@ -26,25 +26,25 @@ const PrivacyPackResult: React.FC<PrivacyPackResultProps> = ({ pack }) => {
     const layout =
         pack.length <= 12
             ? {
-                  dense: false,
-                  gridTop: "200px",
-                  gridTemplateColumns: `repeat(${smallColumnCount}, 380px)`,
-                  columnGap: "110px",
-                  rowGap: "56px",
-                  cardClass: "h-[270px] w-[380px] pt-6",
-                  contentClass: "grid h-full items-center gap-x-2",
-                  columns: "150px 32px 180px",
-                  mainstreamWidth: 150,
-                  alternativesWidth: 180,
-                  logoSize: 140,
-                  fontSize: 22,
-                  alternativeLogoSize: 40,
-                  alternativeFontSize: 16,
-                  alternativeGapClass: "gap-2",
-                  arrowSize: 32,
-              }
+                dense: false,
+                gridTop: "200px",
+                gridTemplateColumns: `repeat(${smallColumnCount}, 380px)`,
+                columnGap: "110px",
+                rowGap: "56px",
+                cardClass: "h-[270px] w-[380px] pt-6",
+                contentClass: "grid h-full items-center gap-x-2",
+                columns: "150px 32px 180px",
+                mainstreamWidth: 150,
+                alternativesWidth: 180,
+                logoSize: 140,
+                fontSize: 22,
+                alternativeLogoSize: 40,
+                alternativeFontSize: 16,
+                alternativeGapClass: "gap-2",
+                arrowSize: 32,
+            }
             : pack.length <= 20
-              ? {
+                ? {
                     dense: false,
                     gridTop: "180px",
                     gridTemplateColumns: "repeat(4, 290px)",
@@ -62,13 +62,13 @@ const PrivacyPackResult: React.FC<PrivacyPackResultProps> = ({ pack }) => {
                     alternativeGapClass: "gap-1.5",
                     arrowSize: 20,
                 }
-              : {
+                : {
                     dense: true,
                     gridTop: "142px",
                     gridTemplateColumns: "repeat(4, 1fr)",
                     columnGap: `${DENSE_COLUMN_GAP}px`,
                     rowGap: compactDense ? "14px" : "18px",
-                    cardClass: `${compactDense ? "h-[150px]" : "h-[166px]"} w-full rounded-lg border border-white/8 bg-[#181818] px-3 py-2.5`,
+                    cardClass: `${compactDense ? "h-[150px]" : "h-[166px]"} w-full rounded-lg border border-white/8 bg-[#202127] px-3 py-2.5`,
                     contentClass: "grid min-h-0 flex-1 items-center gap-x-2",
                     columns: "100px 22px minmax(0,1fr)",
                     mainstreamWidth: 100,
@@ -147,8 +147,8 @@ const PrivacyPackResult: React.FC<PrivacyPackResultProps> = ({ pack }) => {
                         {renderName(
                             alternative.name,
                             layout.alternativesWidth -
-                                layout.alternativeLogoSize -
-                                ALTERNATIVE_ROW_GAP,
+                            layout.alternativeLogoSize -
+                            ALTERNATIVE_ROW_GAP,
                             layout.alternativeFontSize,
                             "min-w-0 flex-1",
                         )}
@@ -164,7 +164,7 @@ const PrivacyPackResult: React.FC<PrivacyPackResultProps> = ({ pack }) => {
                 display: "none",
                 width: "1500px",
                 height: "1500px",
-                backgroundColor: "#121212",
+                backgroundColor: "#1b1b1f",
                 position: "relative",
                 boxSizing: "border-box",
                 overflow: "hidden",
@@ -192,38 +192,55 @@ const PrivacyPackResult: React.FC<PrivacyPackResultProps> = ({ pack }) => {
                     }}
                 >
                     <Image
-                        src={getAssetUrl("/small-logo.png")}
-                        alt="Privacy Pack logo"
-                        width={98}
+                        src={getAssetUrl("/libra-logo.png")}
+                        alt="Libra logo"
+                        width={72}
                         height={72}
-                        className="h-auto"
+                        style={{
+                            width: "72px",
+                            height: "72px",
+                            objectFit: "contain",
+                        }}
                     />
-                    <Image
-                        src={getAssetUrl("/url-logo.png")}
-                        alt="PrivacyPack Logo"
-                        width={474}
-                        height={75}
-                    />
+                    <div
+                        style={{
+                            display: "flex",
+                            alignItems: "baseline",
+                            gap: "14px",
+                        }}
+                    >
+                        <span
+                            style={{
+                                color: "#5ea3ab",
+                                fontSize: "56px",
+                                fontWeight: 700,
+                                letterSpacing: "-0.03em",
+                                lineHeight: 1,
+                            }}
+                        >
+                            PrivacyPack
+                        </span>
+                        <span
+                            style={{
+                                color: "#777777",
+                                fontSize: "24px",
+                                fontWeight: 500,
+                                lineHeight: 1,
+                            }}
+                        >
+                            forked from Ente
+                        </span>
+                    </div>
                 </div>
 
                 <div
                     style={{
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "16px",
                         color: "#777777",
                         fontSize: "28px",
-                        lineHeight: "1",
+                        lineHeight: 1,
                     }}
                 >
-                    <span>by</span>
-                    <Image
-                        src={getAssetUrl("/ente.svg")}
-                        alt="Ente logo"
-                        width={128}
-                        height={40}
-                        className="h-auto"
-                    />
+                    libraserver.site/packcreator
                 </div>
             </div>
 

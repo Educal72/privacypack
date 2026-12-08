@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import MissingAppButton from "@/components/MissingAppButton";
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import CategoryPickers from "@/components/CategoryPickers";
 import ExportButton from "@/components/ExportButton";
@@ -252,18 +253,18 @@ export default function App() {
             actionMessage?.type === "status"
                 ? actionMessage.text
                 : usesSystemFont
-                  ? SYSTEM_FONT_NOTICE
-                  : null,
+                    ? SYSTEM_FONT_NOTICE
+                    : null,
         error: showRetry
             ? EXPORT_FAILED
             : actionMessage?.type === "error"
-              ? actionMessage.text
-              : null,
+                ? actionMessage.text
+                : null,
         retry: showRetry
             ? {
-                  pending: retryPending && !readyImage && !preparationFailed,
-                  onRetry: handleRetry,
-              }
+                pending: retryPending && !readyImage && !preparationFailed,
+                onRetry: handleRetry,
+            }
             : null,
     };
     const exportButtonState = {
@@ -293,17 +294,10 @@ export default function App() {
                         onPointerDownCapture={closePicker}
                         className="flex flex-row items-center gap-3 sm:gap-4"
                     >
-                        <a
-                            href="https://github.com/ente/privacypack?tab=readme-ov-file#add-a-missing-app"
-                            target="_blank"
-                            rel="noopener"
-                            className="text-sm whitespace-nowrap text-[#868686] underline decoration-[#525252] underline-offset-4 hover:text-white hover:decoration-white"
-                        >
+                        <MissingAppButton className="text-sm whitespace-nowrap text-[#868686] underline decoration-[#525252] underline-offset-4 hover:text-white hover:decoration-white">
                             <span className="xs:hidden">Add app</span>
-                            <span className="xs:inline hidden">
-                                Add a missing app
-                            </span>
-                        </a>
+                            <span className="xs:inline hidden">Add a missing app</span>
+                        </MissingAppButton>
                         <ExportButton
                             ref={shareNavbarRef}
                             action="share"
