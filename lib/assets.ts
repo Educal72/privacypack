@@ -2,6 +2,12 @@ import assetVersions from "./asset-versions.json";
 
 const versions: Record<string, string> = assetVersions;
 
+const BASE_PATH = "/packcreator";
+
+function withBase(url: string): string {
+    return url.startsWith("/") && !url.startsWith("//") ? BASE_PATH + url : url;
+}
+
 /** Use a content version so corrected public assets bypass older browser caches. */
 export function getAssetUrl(src: string): string {
     const fragmentIndex = src.indexOf("#");
@@ -14,7 +20,7 @@ export function getAssetUrl(src: string): string {
     const version = versions[pathname];
 
     if (typeof version !== "string") {
-        return src;
+        return withBase(src);
     }
 
     const query = new URLSearchParams(
@@ -22,5 +28,5 @@ export function getAssetUrl(src: string): string {
     );
     query.set("v", version);
 
-    return `${pathname}?${query.toString()}${fragment}`;
+    return withBase(`${pathname}?${query.toString()}${fragment}`);
 }
